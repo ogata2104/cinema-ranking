@@ -92,15 +92,15 @@ def header(meta, years, depth, current=None):
 def footer(updated_at, depth):
     up = "../" * depth
     if (ROOT / "assets" / "tmdb.svg").exists():
-        logo = f'<a href="https://www.themoviedb.org/"><img class="tmdb-logo" src="{up}tmdb.svg" alt="TMDB" height="14"></a>'
+        logo = f'<a href="https://www.themoviedb.org/"><img class="tmdb-logo" src="{up}tmdb.svg" alt="TMDB"></a>'
     else:
         logo = '<a class="tmdb-text" href="https://www.themoviedb.org/">TMDB</a>'
     return f"""<footer class="site-footer">
   <p class="credit">
     {logo}
-    このサイトは TMDB API を使用していますが、TMDB による承認・認定を受けたものではありません。<br>
+    <span>このサイトは TMDB API を使用していますが、TMDB による承認・認定を受けたものではありません。<br>
     ポスター画像は <a href="https://www.themoviedb.org/">The Movie Database (TMDB)</a> から、
-    配信情報は <a href="https://www.justwatch.com/jp">JustWatch</a> のデータ（TMDB 経由）から取得しています。
+    配信情報は <a href="https://www.justwatch.com/jp">JustWatch</a> のデータ（TMDB 経由）から取得しています。</span>
   </p>
   <p class="updated">配信情報の更新日: {esc(updated_at)}（配信状況は変わることがあります）</p>
 </footer>"""
