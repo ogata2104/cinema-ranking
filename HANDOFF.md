@@ -27,10 +27,11 @@ Tumblr（https://www.tumblr.com/ogata2104-cinema-ranking）の年間映画ラン
    - `assets/style.css`：スタイル。`assets/tmdb.svg` を置くとフッターにTMDBの公式ロゴが出る（無ければ文字のクレジットになる。公式ロゴは自動取得できなかったため未配置）
    - 配信アイコンは見放題・無料のみ表示。広告付きプランやU-NEXT内の追加チャンネルは本体にまとめ、「〜 Amazon Channel」は本体が無いときだけ「Prime Video チャンネル（追加料金）」として出す
    - ローカル確認：`python3 scripts/build_site.py && cd site && python3 -m http.server`
-4. 🔶 GitHub Pagesで公開し、Actions で毎週データを更新する
+4. ✅ GitHub Pagesで公開し、Actions で毎週データを更新する
    - リポジトリ：https://github.com/ogata2104/cinema-ranking （Public。2026-12-02作成）
    - 公開URL：https://ogata2104.github.io/cinema-ranking/ （Pages の Source は GitHub Actions。初回デプロイ成功済み）
    - `data/tumblr-backup.json` は `.gitignore` でリポジトリから除外（ローカルにだけ残す）
    - `.github/workflows/update.yml`：毎週月曜 06:23 JST と手動実行で `fetch_tmdb.py` を実行し `data/films.json` をコミット。main への push ではビルドとデプロイだけ行う
-   - 残り：`TMDB_API_KEY` を Secrets に登録（ユーザーが自分のターミナルで `gh secret set TMDB_API_KEY --repo ogata2104/cinema-ranking`）→ `gh workflow run update.yml --repo ogata2104/cinema-ranking` で毎週更新の動作を確認
+   - `TMDB_API_KEY` は Secrets に登録済み（2026-12-02）。手動実行で取得→コミット→デプロイまで成功を確認済み
+   - `films.json` の `updated_at` が毎回変わるため、配信状況に変化がなくても週1回コミットが入る
    - 任意：`assets/tmdb.svg`（TMDB公式ロゴ）を置く、自己紹介サイトからリンクを張る
