@@ -38,10 +38,19 @@ img { display: block; max-width: 100%; height: auto; }
   border-bottom: 1px solid var(--line);
 }
 .site-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
   color: var(--text);
   font-weight: 700;
   font-size: 1.1rem;
   text-decoration: none;
+}
+.site-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 .year-nav {
   display: flex;

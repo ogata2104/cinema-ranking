@@ -84,7 +84,7 @@ def header(meta, years, depth, current=None):
         f'<a href="{up}{y}/"{" aria-current=\"page\"" if y == current else ""}>{y}</a>' for y in years
     )
     return f"""<header class="site-header">
-  <a class="site-title" href="{up}">{esc(meta['title'])}</a>
+  <a class="site-title" href="{up}"><img class="site-icon" src="{up}icon.png" alt="" width="32" height="32">{esc(meta['title'])}</a>
   <nav class="year-nav" aria-label="年別">{links}</nav>
 </header>"""
 
@@ -202,7 +202,7 @@ def main():
     if SITE.exists():
         shutil.rmtree(SITE)
     SITE.mkdir()
-    for name in ("style.css", "tmdb.svg"):
+    for name in ("style.css", "tmdb.svg", "icon.png"):
         if (ROOT / "assets" / name).exists():
             shutil.copy(ROOT / "assets" / name, SITE / name)
     (SITE / "index.html").write_text(index_page(meta, data_years, films, years, updated))
