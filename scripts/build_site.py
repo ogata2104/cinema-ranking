@@ -8,6 +8,7 @@
 JavaScript は使わない。API は叩かないので TMDB_API_KEY は不要。
 使い方: python3 scripts/build_site.py
 """
+import hashlib
 import html
 import json
 import shutil
@@ -18,6 +19,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 IMG = "https://image.tmdb.org/t/p"
 JST = timezone(timedelta(hours=9))
+# CSS を変えたらURLも変わるようにして、ブラウザに残った古いCSSが使われるのを防ぐ
+CSS_VERSION = hashlib.sha256((ROOT / "assets" / "style.css").read_bytes()).hexdigest()[:8]
 
 # 同じサービスの別プラン（広告付き・U-NEXT内の追加チャンネル）を 1 つにまとめる。
 # 値は (表示順, 表示名, ロゴを借りる provider_id)
@@ -69,7 +72,7 @@ def page(title, body, depth=0, description=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
-<link rel="stylesheet" href="{up}style.css">
+<link rel="stylesheet" href="{up}style.css?v={CSS_VERSION}">
 </head>
 <body>
 {body}
