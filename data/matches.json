@@ -1,0 +1,3617 @@
+{
+  "2025-1": {
+    "year": 2025,
+    "rank": 1,
+    "title": "サブスタンス",
+    "tmdb_id": 933260,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 933260,
+        "title": "サブスタンス",
+        "original_title": "The Substance",
+        "year": 2024,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 18.2
+      }
+    ]
+  },
+  "2025-2": {
+    "year": 2025,
+    "rank": 2,
+    "title": "ふつうの子ども",
+    "tmdb_id": 1476988,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1476988,
+        "title": "ふつうの子ども",
+        "original_title": "ふつうの子ども",
+        "year": 2025,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.7
+      }
+    ]
+  },
+  "2025-3": {
+    "year": 2025,
+    "rank": 3,
+    "title": "I Like Movies　アイ・ライク・ムービーズ",
+    "tmdb_id": 980996,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 980996,
+        "title": "I Like Movies アイ・ライク・ムービーズ",
+        "original_title": "I Like Movies",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.4
+      }
+    ]
+  },
+  "2025-4": {
+    "year": 2025,
+    "rank": 4,
+    "title": "トワイライト・ウォリアーズ 決戦！九龍城砦",
+    "tmdb_id": 923667,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 923667,
+        "title": "トワイライト・ウォリアーズ 決戦！九龍城砦",
+        "original_title": "九龍城寨之圍城",
+        "year": 2024,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 5.8
+      }
+    ]
+  },
+  "2025-5": {
+    "year": 2025,
+    "rank": 5,
+    "title": "たべっ子どうぶつ THE MOVIE",
+    "tmdb_id": 1329578,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1329578,
+        "title": "たべっ子どうぶつ THE MOVIE",
+        "original_title": "たべっ子どうぶつ THE MOVIE",
+        "year": 2025,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.4
+      }
+    ]
+  },
+  "2025-6": {
+    "year": 2025,
+    "rank": 6,
+    "title": "敵",
+    "tmdb_id": 1361934,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1361934,
+        "title": "敵",
+        "original_title": "敵",
+        "year": 2025,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.3
+      },
+      {
+        "tmdb_id": 1152230,
+        "title": "敵對",
+        "original_title": "敵對",
+        "year": 2001,
+        "score": 0.167,
+        "similarity": 0.667,
+        "popularity": 0.4
+      },
+      {
+        "tmdb_id": 724495,
+        "title": "ウーマン・キング 無敵の女戦士たち",
+        "original_title": "The Woman King",
+        "year": 2022,
+        "score": 0.025,
+        "similarity": 0.125,
+        "popularity": 7.8
+      },
+      {
+        "tmdb_id": 15876,
+        "title": "眼下の敵",
+        "original_title": "The Enemy Below",
+        "year": 1957,
+        "score": -0.1,
+        "similarity": 0.4,
+        "popularity": 1.7
+      },
+      {
+        "tmdb_id": 102477,
+        "title": "情逢敵手",
+        "original_title": "情逢敵手",
+        "year": 1985,
+        "score": -0.1,
+        "similarity": 0.4,
+        "popularity": 1.1
+      }
+    ]
+  },
+  "2025-7": {
+    "year": 2025,
+    "rank": 7,
+    "title": "無名の人生",
+    "tmdb_id": 1441453,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1441453,
+        "title": "無名の人生",
+        "original_title": "無名の人生",
+        "year": 2025,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.3
+      }
+    ]
+  },
+  "2025-8": {
+    "year": 2025,
+    "rank": 8,
+    "title": "劇場版『チェンソーマン　レぜ篇』",
+    "tmdb_id": 1218925,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1218925,
+        "title": "劇場版 チェンソーマン レゼ篇",
+        "original_title": "劇場版 チェンソーマン レゼ篇",
+        "year": 2025,
+        "score": 0.923,
+        "similarity": 0.923,
+        "popularity": 28.8
+      },
+      {
+        "tmdb_id": 1544513,
+        "title": "チェンソーマン総集篇 前篇",
+        "original_title": "チェンソーマン総集篇 前篇",
+        "year": 2025,
+        "score": 0.727,
+        "similarity": 0.727,
+        "popularity": 2.3
+      },
+      {
+        "tmdb_id": 1544707,
+        "title": "チェンソーマン総集篇 後篇",
+        "original_title": "チェンソーマン総集篇 後篇",
+        "year": 2025,
+        "score": 0.727,
+        "similarity": 0.727,
+        "popularity": 1.0
+      },
+      {
+        "tmdb_id": 1607845,
+        "title": "チェンソーマン 刺客篇",
+        "original_title": "チェンソーマン 刺客篇",
+        "year": null,
+        "score": 0.65,
+        "similarity": 0.8,
+        "popularity": 1.7
+      },
+      {
+        "tmdb_id": 1215074,
+        "title": "『チェンソーマン』ザ・ステージ",
+        "original_title": "『チェンソーマン』ザ・ステージ",
+        "year": 2024,
+        "score": 0.636,
+        "similarity": 0.636,
+        "popularity": 0.5
+      }
+    ]
+  },
+  "2025-9": {
+    "year": 2025,
+    "rank": 9,
+    "title": "ワン・バトル・アフター・アナザー",
+    "tmdb_id": 1054867,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1054867,
+        "title": "ワン・バトル・アフター・アナザー",
+        "original_title": "One Battle After Another",
+        "year": 2025,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 23.6
+      }
+    ]
+  },
+  "2025-10": {
+    "year": 2025,
+    "rank": 10,
+    "title": "リンダ　リンダ　リンダ　4K",
+    "tmdb_id": 27337,
+    "confidence": "manual",
+    "reasons": [],
+    "candidates": []
+  },
+  "2024-1": {
+    "year": 2024,
+    "rank": 1,
+    "title": "ロボット・ドリームズ",
+    "tmdb_id": 838240,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 838240,
+        "title": "ロボット・ドリームズ",
+        "original_title": "Robot Dreams",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 5.0
+      }
+    ]
+  },
+  "2024-2": {
+    "year": 2024,
+    "rank": 2,
+    "title": "動物界",
+    "tmdb_id": 943134,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 943134,
+        "title": "動物界",
+        "original_title": "Le Règne animal",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 3.3
+      },
+      {
+        "tmdb_id": 1597469,
+        "title": "め〜てると動物の世界",
+        "original_title": "め〜てると動物の世界",
+        "year": 2024,
+        "score": 0.5,
+        "similarity": 0.5,
+        "popularity": 0.1
+      },
+      {
+        "tmdb_id": 518764,
+        "title": "カイジ 動物世界",
+        "original_title": "动物世界",
+        "year": 2018,
+        "score": 0.1,
+        "similarity": 0.6,
+        "popularity": 2.2
+      },
+      {
+        "tmdb_id": 1432118,
+        "title": "自然界のつりあい－動物の数は何できまるか",
+        "original_title": "自然界のつりあい－動物の数は何できまるか",
+        "year": 1972,
+        "score": -0.318,
+        "similarity": 0.182,
+        "popularity": 0.0
+      },
+      {
+        "tmdb_id": 528965,
+        "title": "Animal House",
+        "original_title": "Animal House",
+        "year": 2011,
+        "score": -0.5,
+        "similarity": 0.0,
+        "popularity": 0.2
+      }
+    ]
+  },
+  "2024-3": {
+    "year": 2024,
+    "rank": 3,
+    "title": "あんのこと",
+    "tmdb_id": 1219439,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1219439,
+        "title": "あんのこと",
+        "original_title": "あんのこと",
+        "year": 2024,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.1
+      },
+      {
+        "tmdb_id": 1501747,
+        "title": "俺が死んだあとのこと",
+        "original_title": "俺が死んだあとのこと",
+        "year": 2024,
+        "score": 0.533,
+        "similarity": 0.533,
+        "popularity": 0.1
+      },
+      {
+        "tmdb_id": 1284004,
+        "title": "母の日と共にあらんことを",
+        "original_title": "May the 12th Be with You",
+        "year": 2024,
+        "score": 0.471,
+        "similarity": 0.471,
+        "popularity": 2.7
+      },
+      {
+        "tmdb_id": 869753,
+        "title": "あざみさんのこと 誰でもない恋人たちの風景 vol.2",
+        "original_title": "あざみさんのこと 誰でもない恋人たちの風景 vol.2",
+        "year": 2020,
+        "score": 0.045,
+        "similarity": 0.345,
+        "popularity": 0.7
+      },
+      {
+        "tmdb_id": 1204484,
+        "title": "ほんとにあった! こっくりさんの呪い ~実録・狐狗狸~",
+        "original_title": "ほんとにあった! こっくりさんの呪い ~実録・狐狗狸~",
+        "year": 2005,
+        "score": -0.269,
+        "similarity": 0.231,
+        "popularity": 0.1
+      }
+    ]
+  },
+  "2024-4": {
+    "year": 2024,
+    "rank": 4,
+    "title": "ルックバック",
+    "tmdb_id": 1244492,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1244492,
+        "title": "ルックバック",
+        "original_title": "ルックバック",
+        "year": 2024,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 10.6
+      },
+      {
+        "tmdb_id": 1591675,
+        "title": "ルックバック",
+        "original_title": "ルックバック",
+        "year": 2026,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 5.6
+      }
+    ]
+  },
+  "2024-5": {
+    "year": 2024,
+    "rank": 5,
+    "title": "侍タイムスリッパー",
+    "tmdb_id": 1287819,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1287819,
+        "title": "侍タイムスリッパー",
+        "original_title": "侍タイムスリッパー",
+        "year": 2024,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.7
+      }
+    ]
+  },
+  "2024-6": {
+    "year": 2024,
+    "rank": 6,
+    "title": "PERFECT DAYS",
+    "tmdb_id": 976893,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 976893,
+        "title": "PERFECT DAYS",
+        "original_title": "PERFECT DAYS",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 11.1
+      },
+      {
+        "tmdb_id": 1502741,
+        "title": "\"Perfect Wedding Days\"",
+        "original_title": "\"Perfect Wedding Days\"",
+        "year": null,
+        "score": 0.609,
+        "similarity": 0.759,
+        "popularity": 0.3
+      },
+      {
+        "tmdb_id": 1396258,
+        "title": "Now is Now: Wim Wenders on 'Perfect Days'",
+        "original_title": "Now is Now: Wim Wenders on 'Perfect Days'",
+        "year": 2024,
+        "score": 0.524,
+        "similarity": 0.524,
+        "popularity": 0.3
+      },
+      {
+        "tmdb_id": 101140,
+        "title": "Perfect Days",
+        "original_title": "Perfect Days",
+        "year": 2011,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 0.4
+      },
+      {
+        "tmdb_id": 390107,
+        "title": "How to Be a Perfect Person in Just Three Days",
+        "original_title": "How to Be a Perfect Person in Just Three Days",
+        "year": 1984,
+        "score": -0.032,
+        "similarity": 0.468,
+        "popularity": 0.9
+      }
+    ]
+  },
+  "2024-7": {
+    "year": 2024,
+    "rank": 7,
+    "title": "シビル・ウォー アメリカ最後の日",
+    "tmdb_id": 929590,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 929590,
+        "title": "シビル・ウォー アメリカ最後の日",
+        "original_title": "Civil War",
+        "year": 2024,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 11.2
+      }
+    ]
+  },
+  "2024-8": {
+    "year": 2024,
+    "rank": 8,
+    "title": "大きな家",
+    "tmdb_id": 1395731,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1395731,
+        "title": "大きな家",
+        "original_title": "大きな家",
+        "year": 2024,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.3
+      },
+      {
+        "tmdb_id": 805538,
+        "title": "家の前に大きな木がある",
+        "original_title": "家の前に大きな木がある",
+        "year": 2020,
+        "score": 0.1,
+        "similarity": 0.4,
+        "popularity": 0.2
+      },
+      {
+        "tmdb_id": 1136329,
+        "title": "いきものがかりの みなさん、こんにつあー!! THE LIVE 2021!!!",
+        "original_title": "いきものがかりの みなさん、こんにつあー!! THE LIVE 2021!!!",
+        "year": 2021,
+        "score": 0.021,
+        "similarity": 0.121,
+        "popularity": 0.3
+      },
+      {
+        "tmdb_id": 411243,
+        "title": "いきものがかりの みなさん、こんにつあー!! 2013 ～ I ～",
+        "original_title": "いきものがかりの みなさん、こんにつあー!! 2013 ～ I ～",
+        "year": 2014,
+        "score": -0.352,
+        "similarity": 0.148,
+        "popularity": 0.1
+      },
+      {
+        "tmdb_id": 1501082,
+        "title": "いきものがかりの みなさん、こんにつあー!! 2012 ~NEWTRAL~",
+        "original_title": "いきものがかりの みなさん、こんにつあー!! 2012 ~NEWTRAL~",
+        "year": 2013,
+        "score": -0.379,
+        "similarity": 0.121,
+        "popularity": 0.1
+      }
+    ]
+  },
+  "2024-9": {
+    "year": 2024,
+    "rank": 9,
+    "title": "ホールドオーバーズ 置いてきぼりのホリディ",
+    "tmdb_id": 840430,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 840430,
+        "title": "ホールドオーバーズ 置いてけぼりのホリディ",
+        "original_title": "The Holdovers",
+        "year": 2023,
+        "score": 0.95,
+        "similarity": 0.95,
+        "popularity": 15.4
+      }
+    ]
+  },
+  "2024-10": {
+    "year": 2024,
+    "rank": 10,
+    "title": "ストップ・メイキング・センス 4Kレストア",
+    "tmdb_id": 24128,
+    "confidence": "manual",
+    "reasons": [],
+    "candidates": []
+  },
+  "2023-1": {
+    "year": 2023,
+    "rank": 1,
+    "title": "エンドロールのつづき",
+    "tmdb_id": 821494,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 821494,
+        "title": "エンドロールのつづき",
+        "original_title": "છેલ્લો શો",
+        "year": 2022,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.0
+      }
+    ]
+  },
+  "2023-2": {
+    "year": 2023,
+    "rank": 2,
+    "title": "SAND LAND",
+    "tmdb_id": 1062372,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1062372,
+        "title": "SAND LAND",
+        "original_title": "SAND LAND",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.5
+      },
+      {
+        "tmdb_id": 822191,
+        "title": "Sand Land",
+        "original_title": "Sand Land",
+        "year": 2020,
+        "score": 0.9,
+        "similarity": 1.0,
+        "popularity": 0.1
+      },
+      {
+        "tmdb_id": 335578,
+        "title": "ヒトラーの忘れもの",
+        "original_title": "Under sandet",
+        "year": 2015,
+        "score": -0.079,
+        "similarity": 0.421,
+        "popularity": 2.1
+      },
+      {
+        "tmdb_id": 1191016,
+        "title": "Au pays de George Sand",
+        "original_title": "Au pays de George Sand",
+        "year": 1926,
+        "score": -0.192,
+        "similarity": 0.308,
+        "popularity": 0.2
+      },
+      {
+        "tmdb_id": 1198295,
+        "title": "The Land of Shadowed Sand",
+        "original_title": "The Land of Shadowed Sand",
+        "year": 2006,
+        "score": -0.224,
+        "similarity": 0.276,
+        "popularity": 0.3
+      }
+    ]
+  },
+  "2023-3": {
+    "year": 2023,
+    "rank": 3,
+    "title": "TAR/ター",
+    "tmdb_id": 817758,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 817758,
+        "title": "TAR／ター",
+        "original_title": "TÁR",
+        "year": 2022,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 5.8
+      },
+      {
+        "tmdb_id": 469162,
+        "title": "ターザン",
+        "original_title": "ターザン",
+        "year": 1990,
+        "score": -0.056,
+        "similarity": 0.444,
+        "popularity": 0.2
+      }
+    ]
+  },
+  "2023-4": {
+    "year": 2023,
+    "rank": 4,
+    "title": "ザ・フラッシュ",
+    "tmdb_id": 298618,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 298618,
+        "title": "ザ・フラッシュ",
+        "original_title": "The Flash",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 13.8
+      },
+      {
+        "tmdb_id": 410780,
+        "title": "ザ・フラッシュ3",
+        "original_title": "The Flash III: Deadly Nightshade",
+        "year": 1992,
+        "score": 0.423,
+        "similarity": 0.923,
+        "popularity": 1.2
+      },
+      {
+        "tmdb_id": 232842,
+        "title": "最新・最強・最速のヒーロー / ザ・フラッシュ",
+        "original_title": "The Flash",
+        "year": 1990,
+        "score": 0.022,
+        "similarity": 0.522,
+        "popularity": 1.8
+      },
+      {
+        "tmdb_id": 222619,
+        "title": "ザ・フラッシュ2/超音速のＳＦヒーローに謎の怪人が逆襲",
+        "original_title": "The Flash II: Revenge of the Trickster",
+        "year": 1991,
+        "score": -0.113,
+        "similarity": 0.387,
+        "popularity": 1.2
+      }
+    ]
+  },
+  "2023-5": {
+    "year": 2023,
+    "rank": 5,
+    "title": "コカイン・ベア",
+    "tmdb_id": 804150,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 804150,
+        "title": "コカイン・ベア",
+        "original_title": "Cocaine Bear",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 6.7
+      }
+    ]
+  },
+  "2023-6": {
+    "year": 2023,
+    "rank": 6,
+    "title": "ウォンカとチョコレート工場のはじまり",
+    "tmdb_id": 787699,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 787699,
+        "title": "ウォンカとチョコレート工場のはじまり",
+        "original_title": "Wonka",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 13.8
+      }
+    ]
+  },
+  "2023-7": {
+    "year": 2023,
+    "rank": 7,
+    "title": "ガーディアンズ・オブ・ギャラクシー：VOLUME 3",
+    "tmdb_id": 447365,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 447365,
+        "title": "ガーディアンズ・オブ・ギャラクシー：VOLUME 3",
+        "original_title": "Guardians of the Galaxy Vol. 3",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 25.8
+      }
+    ]
+  },
+  "2023-8": {
+    "year": 2023,
+    "rank": 8,
+    "title": "さよなら　ほやマン",
+    "tmdb_id": 1200910,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1200910,
+        "title": "さよなら ほやマン",
+        "original_title": "さよなら ほやマン",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.5
+      }
+    ]
+  },
+  "2023-9": {
+    "year": 2023,
+    "rank": 9,
+    "title": "ミュータント・タートルズ：ミュータント・パニック",
+    "tmdb_id": 614930,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 614930,
+        "title": "ミュータント・タートルズ：ミュータント・パニック！",
+        "original_title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 6.8
+      }
+    ]
+  },
+  "2023-10": {
+    "year": 2023,
+    "rank": 10,
+    "title": "ベイビーわるきゅーれ 2ベイビー",
+    "tmdb_id": 1077600,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1077600,
+        "title": "ベイビーわるきゅーれ2ベイビー",
+        "original_title": "ベイビーわるきゅーれ2ベイビー",
+        "year": 2023,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 2.2
+      }
+    ]
+  },
+  "2022-1": {
+    "year": 2022,
+    "rank": 1,
+    "title": "ハケンアニメ！",
+    "tmdb_id": 947166,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 947166,
+        "title": "ハケンアニメ！",
+        "original_title": "ハケンアニメ！",
+        "year": 2022,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.7
+      }
+    ]
+  },
+  "2022-2": {
+    "year": 2022,
+    "rank": 2,
+    "title": "シャドウ・イン・クラウド",
+    "tmdb_id": 675327,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 675327,
+        "title": "シャドウ・イン・クラウド",
+        "original_title": "Shadow in the Cloud",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 3.5
+      }
+    ]
+  },
+  "2022-3": {
+    "year": 2022,
+    "rank": 3,
+    "title": "スパイダーマン ノー・ウェイ・ホーム",
+    "tmdb_id": 634649,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 634649,
+        "title": "スパイダーマン：ノー・ウェイ・ホーム",
+        "original_title": "Spider-Man: No Way Home",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 41.9
+      }
+    ]
+  },
+  "2022-4": {
+    "year": 2022,
+    "rank": 4,
+    "title": "ドラゴンボール超　スーパーヒーロー",
+    "tmdb_id": 610150,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 610150,
+        "title": "ドラゴンボール超 スーパーヒーロー",
+        "original_title": "ドラゴンボール超 スーパーヒーロー",
+        "year": 2022,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 5.3
+      }
+    ]
+  },
+  "2022-5": {
+    "year": 2022,
+    "rank": 5,
+    "title": "RRR",
+    "tmdb_id": 579974,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 579974,
+        "title": "RRR",
+        "original_title": "రౌద్రం రణం రుధిరం",
+        "year": 2022,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 11.8
+      },
+      {
+        "tmdb_id": 1048714,
+        "title": "Untitled RRR Sequel",
+        "original_title": "Untitled RRR Sequel",
+        "year": null,
+        "score": 0.15,
+        "similarity": 0.3,
+        "popularity": 0.1
+      },
+      {
+        "tmdb_id": 21778,
+        "title": "RRRrrrr!!!",
+        "original_title": "RRRrrrr!!!",
+        "year": 2004,
+        "score": 0.1,
+        "similarity": 0.6,
+        "popularity": 3.0
+      },
+      {
+        "tmdb_id": 954574,
+        "title": "Rrringg!",
+        "original_title": "Rrringg!",
+        "year": 1991,
+        "score": 0.1,
+        "similarity": 0.6,
+        "popularity": 0.0
+      },
+      {
+        "tmdb_id": 1400515,
+        "title": "RRR ビハインド＆ビヨンド",
+        "original_title": "ఆర్‌ఆర్‌ఆర్‌: బిహైండ్‌ అండ్‌ బియాండ్‌",
+        "year": 2024,
+        "score": -0.1,
+        "similarity": 0.4,
+        "popularity": 0.7
+      }
+    ]
+  },
+  "2022-6": {
+    "year": 2022,
+    "rank": 6,
+    "title": "トップガン・マーヴェリック",
+    "tmdb_id": 361743,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 361743,
+        "title": "トップガン マーヴェリック",
+        "original_title": "Top Gun: Maverick",
+        "year": 2022,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 22.7
+      }
+    ]
+  },
+  "2022-7": {
+    "year": 2022,
+    "rank": 7,
+    "title": "ゴーストバスターズ／アフターライフ",
+    "tmdb_id": 425909,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 425909,
+        "title": "ゴーストバスターズ／アフターライフ",
+        "original_title": "Ghostbusters: Afterlife",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 8.2
+      }
+    ]
+  },
+  "2022-8": {
+    "year": 2022,
+    "rank": 8,
+    "title": "THE FIRST SLAM DUNK",
+    "tmdb_id": 783675,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 783675,
+        "title": "THE FIRST SLAM DUNK",
+        "original_title": "THE FIRST SLAM DUNK",
+        "year": 2022,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 6.3
+      }
+    ]
+  },
+  "2022-9": {
+    "year": 2022,
+    "rank": 9,
+    "title": "リコリス・ピザ",
+    "tmdb_id": 718032,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 718032,
+        "title": "リコリス・ピザ",
+        "original_title": "Licorice Pizza",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 5.9
+      }
+    ]
+  },
+  "2022-10": {
+    "year": 2022,
+    "rank": 10,
+    "title": "かがみの孤城",
+    "tmdb_id": 942881,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 942881,
+        "title": "かがみの孤城",
+        "original_title": "かがみの孤城",
+        "year": 2022,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 3.4
+      },
+      {
+        "tmdb_id": 1245045,
+        "title": "「かがみの孤城」の前と後",
+        "original_title": "「かがみの孤城」の前と後",
+        "year": 2023,
+        "score": 0.25,
+        "similarity": 0.75,
+        "popularity": 0.2
+      }
+    ]
+  },
+  "2021-1": {
+    "year": 2021,
+    "rank": 1,
+    "title": "由宇子の天秤",
+    "tmdb_id": 741648,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 741648,
+        "title": "由宇子の天秤",
+        "original_title": "由宇子の天秤",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.1
+      }
+    ]
+  },
+  "2021-2": {
+    "year": 2021,
+    "rank": 2,
+    "title": "ボクたちはみんな大人になれなかった",
+    "tmdb_id": 785544,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 785544,
+        "title": "ボクたちはみんな大人になれなかった",
+        "original_title": "ボクたちはみんな大人になれなかった",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.5
+      }
+    ]
+  },
+  "2021-3": {
+    "year": 2021,
+    "rank": 3,
+    "title": "ノマドランド",
+    "tmdb_id": 581734,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 581734,
+        "title": "ノマドランド",
+        "original_title": "Nomadland",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 7.1
+      }
+    ]
+  },
+  "2021-4": {
+    "year": 2021,
+    "rank": 4,
+    "title": "フリー・ガイ",
+    "tmdb_id": 550988,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 550988,
+        "title": "フリー・ガイ",
+        "original_title": "Free Guy",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 14.2
+      }
+    ]
+  },
+  "2021-5": {
+    "year": 2021,
+    "rank": 5,
+    "title": "劇場版 きのう何食べた？",
+    "tmdb_id": 824362,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 824362,
+        "title": "劇場版「きのう何食べた？」",
+        "original_title": "劇場版「きのう何食べた？」",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.1
+      }
+    ]
+  },
+  "2021-6": {
+    "year": 2021,
+    "rank": 6,
+    "title": "リスペクト",
+    "tmdb_id": 592863,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 592863,
+        "title": "リスペクト",
+        "original_title": "Respect",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 3.1
+      }
+    ]
+  },
+  "2021-7": {
+    "year": 2021,
+    "rank": 7,
+    "title": "アメリカン・ユートピア",
+    "tmdb_id": 668800,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 668800,
+        "title": "アメリカン・ユートピア",
+        "original_title": "David Byrne's American Utopia",
+        "year": 2020,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.7
+      }
+    ]
+  },
+  "2021-8": {
+    "year": 2021,
+    "rank": 8,
+    "title": "ラストナイト・イン・ソーホー",
+    "tmdb_id": 576845,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 576845,
+        "title": "ラストナイト・イン・ソーホー",
+        "original_title": "Last Night in Soho",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 6.6
+      }
+    ]
+  },
+  "2021-9": {
+    "year": 2021,
+    "rank": 9,
+    "title": "DUNE/デューン 砂の惑星",
+    "tmdb_id": 438631,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 438631,
+        "title": "DUNE／デューン 砂の惑星",
+        "original_title": "Dune",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 51.0
+      },
+      {
+        "tmdb_id": 744738,
+        "title": "デューン・サバイバー 砂の惑星",
+        "original_title": "Dune Drifter",
+        "year": 2020,
+        "score": 0.64,
+        "similarity": 0.64,
+        "popularity": 0.7
+      },
+      {
+        "tmdb_id": 841,
+        "title": "デューン／砂の惑星",
+        "original_title": "Dune",
+        "year": 1984,
+        "score": 0.3,
+        "similarity": 0.8,
+        "popularity": 13.4
+      },
+      {
+        "tmdb_id": 1170608,
+        "title": "デューン 砂の惑星PART3",
+        "original_title": "Dune: Part Three",
+        "year": 2026,
+        "score": 0.14,
+        "similarity": 0.64,
+        "popularity": 72.6
+      },
+      {
+        "tmdb_id": 693134,
+        "title": "デューン 砂の惑星PART2",
+        "original_title": "Dune: Part Two",
+        "year": 2024,
+        "score": 0.14,
+        "similarity": 0.64,
+        "popularity": 59.4
+      }
+    ]
+  },
+  "2021-10": {
+    "year": 2021,
+    "rank": 10,
+    "title": "機動戦士ガンダム 閃光のハサウェイ",
+    "tmdb_id": 685274,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 685274,
+        "title": "機動戦士ガンダム 閃光のハサウェイ",
+        "original_title": "機動戦士ガンダム 閃光のハサウェイ",
+        "year": 2021,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 5.3
+      },
+      {
+        "tmdb_id": 910850,
+        "title": "機動戦士ガンダム  閃光のハサウェイ キルケーの魔女",
+        "original_title": "機動戦士ガンダム  閃光のハサウェイ キルケーの魔女",
+        "year": 2026,
+        "score": 0.321,
+        "similarity": 0.821,
+        "popularity": 4.6
+      }
+    ]
+  },
+  "2020-1": {
+    "year": 2020,
+    "rank": 1,
+    "title": "ジョジョ・ラビット",
+    "tmdb_id": 515001,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 515001,
+        "title": "ジョジョ・ラビット",
+        "original_title": "Jojo Rabbit",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 10.6
+      }
+    ]
+  },
+  "2020-2": {
+    "year": 2020,
+    "rank": 2,
+    "title": "はりぼて",
+    "tmdb_id": 780716,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 780716,
+        "title": "はりぼて",
+        "original_title": "はりぼて",
+        "year": 2020,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.2
+      },
+      {
+        "tmdb_id": 859838,
+        "title": "昇り竜鉄火肌",
+        "original_title": "昇り竜鉄火肌",
+        "year": 1969,
+        "score": -0.3,
+        "similarity": 0.2,
+        "popularity": 0.8
+      }
+    ]
+  },
+  "2020-3": {
+    "year": 2020,
+    "rank": 3,
+    "title": "ブックスマート卒業前夜のパーティーデビュー",
+    "tmdb_id": 505600,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 505600,
+        "title": "ブックスマート 卒業前夜のパーティーデビュー",
+        "original_title": "Booksmart",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 5.3
+      }
+    ]
+  },
+  "2020-4": {
+    "year": 2020,
+    "rank": 4,
+    "title": "鵞鳥湖の夜",
+    "tmdb_id": 575428,
+    "confidence": "manual",
+    "reasons": [],
+    "candidates": []
+  },
+  "2020-5": {
+    "year": 2020,
+    "rank": 5,
+    "title": "パラサイト 　半地下の家族",
+    "tmdb_id": 496243,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 496243,
+        "title": "パラサイト 半地下の家族",
+        "original_title": "기생충",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 41.0
+      }
+    ]
+  },
+  "2020-6": {
+    "year": 2020,
+    "rank": 6,
+    "title": "透明人間",
+    "tmdb_id": 570670,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 570670,
+        "title": "透明人間",
+        "original_title": "The Invisible Man",
+        "year": 2020,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 7.4
+      },
+      {
+        "tmdb_id": 10787,
+        "title": "透明人間",
+        "original_title": "The Invisible Man",
+        "year": 1933,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 3.3
+      },
+      {
+        "tmdb_id": 2687,
+        "title": "透明人間",
+        "original_title": "Memoirs of an Invisible Man",
+        "year": 1992,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 3.1
+      },
+      {
+        "tmdb_id": 271833,
+        "title": "透明人間",
+        "original_title": "透明人間",
+        "year": 1954,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 0.9
+      },
+      {
+        "tmdb_id": 33475,
+        "title": "凸凹透明人間",
+        "original_title": "Bud Abbott and Lou Costello Meet the Invisible Man",
+        "year": 1951,
+        "score": 0.3,
+        "similarity": 0.8,
+        "popularity": 2.1
+      }
+    ]
+  },
+  "2020-7": {
+    "year": 2020,
+    "rank": 7,
+    "title": "音楽",
+    "tmdb_id": 626767,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 626767,
+        "title": "音楽",
+        "original_title": "音楽",
+        "year": 2020,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.4
+      },
+      {
+        "tmdb_id": 103453,
+        "title": "音楽",
+        "original_title": "音楽",
+        "year": 1972,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 0.4
+      },
+      {
+        "tmdb_id": 570503,
+        "title": "ユ・ヨルの音楽アルバム",
+        "original_title": "유열의 음악앨범",
+        "year": 2019,
+        "score": 0.333,
+        "similarity": 0.333,
+        "popularity": 2.4
+      },
+      {
+        "tmdb_id": 336481,
+        "title": "音楽少女",
+        "original_title": "音楽少女",
+        "year": 2015,
+        "score": 0.267,
+        "similarity": 0.667,
+        "popularity": 0.9
+      },
+      {
+        "tmdb_id": 822,
+        "title": "音楽サロン",
+        "original_title": "জলসাঘর",
+        "year": 1958,
+        "score": 0.071,
+        "similarity": 0.571,
+        "popularity": 1.4
+      }
+    ]
+  },
+  "2020-8": {
+    "year": 2020,
+    "rank": 8,
+    "title": "羅小黒戦記（ロシャオヘイセンキ） ぼくが選ぶ未来",
+    "tmdb_id": 620249,
+    "confidence": "manual",
+    "reasons": [],
+    "candidates": []
+  },
+  "2020-9": {
+    "year": 2020,
+    "rank": 9,
+    "title": "とんかつDJアゲ太郎",
+    "tmdb_id": 698862,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 698862,
+        "title": "とんかつDJアゲ太郎",
+        "original_title": "とんかつDJアゲ太郎",
+        "year": 2020,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.0
+      }
+    ]
+  },
+  "2020-10": {
+    "year": 2020,
+    "rank": 10,
+    "title": "男はつらいよ　お帰り寅さん",
+    "tmdb_id": 615199,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 615199,
+        "title": "男はつらいよ お帰り 寅さん",
+        "original_title": "男はつらいよ お帰り 寅さん",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.5
+      }
+    ]
+  },
+  "2019-1": {
+    "year": 2019,
+    "rank": 1,
+    "title": "ブラック・クランズマン",
+    "tmdb_id": 487558,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 487558,
+        "title": "ブラック・クランズマン",
+        "original_title": "BlacKkKlansman",
+        "year": 2018,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 6.5
+      }
+    ]
+  },
+  "2019-2": {
+    "year": 2019,
+    "rank": 2,
+    "title": "アベンジャーズ/エンドゲーム",
+    "tmdb_id": 299534,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 299534,
+        "title": "アベンジャーズ／エンドゲーム",
+        "original_title": "Avengers: Endgame",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 43.1
+      }
+    ]
+  },
+  "2019-3": {
+    "year": 2019,
+    "rank": 3,
+    "title": "新聞記者",
+    "tmdb_id": 611257,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 611257,
+        "title": "新聞記者",
+        "original_title": "新聞記者",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.4
+      },
+      {
+        "tmdb_id": 660374,
+        "title": "i ー 新聞記者ドキュメント ー",
+        "original_title": "i ー 新聞記者ドキュメント ー",
+        "year": 2019,
+        "score": 0.471,
+        "similarity": 0.471,
+        "popularity": 0.2
+      },
+      {
+        "tmdb_id": 509598,
+        "title": "赤い闇 スターリンの冷たい大地で",
+        "original_title": "Mr. Jones",
+        "year": 2019,
+        "score": 0.0,
+        "similarity": 0.0,
+        "popularity": 2.8
+      },
+      {
+        "tmdb_id": 31323,
+        "title": "Reporters",
+        "original_title": "Reporters",
+        "year": 1981,
+        "score": -0.5,
+        "similarity": 0.0,
+        "popularity": 0.9
+      }
+    ]
+  },
+  "2019-4": {
+    "year": 2019,
+    "rank": 4,
+    "title": "ジョーカー",
+    "tmdb_id": 475557,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 475557,
+        "title": "ジョーカー",
+        "original_title": "Joker",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 24.8
+      },
+      {
+        "tmdb_id": 319669,
+        "title": "ジョーカー・ゲーム",
+        "original_title": "ジョーカー・ゲーム",
+        "year": 2015,
+        "score": 0.469,
+        "similarity": 0.769,
+        "popularity": 1.0
+      },
+      {
+        "tmdb_id": 155450,
+        "title": "ジョーカー野郎",
+        "original_title": "The Jokers",
+        "year": 1967,
+        "score": 0.333,
+        "similarity": 0.833,
+        "popularity": 0.7
+      },
+      {
+        "tmdb_id": 1293203,
+        "title": "悪党ジョーカー",
+        "original_title": "悪党ジョーカー",
+        "year": 2007,
+        "score": 0.333,
+        "similarity": 0.833,
+        "popularity": 0.3
+      },
+      {
+        "tmdb_id": 877929,
+        "title": "レディ・ジョーカー",
+        "original_title": "レディ・ジョーカー",
+        "year": 2004,
+        "score": 0.269,
+        "similarity": 0.769,
+        "popularity": 0.7
+      }
+    ]
+  },
+  "2019-5": {
+    "year": 2019,
+    "rank": 5,
+    "title": "翔んで埼玉",
+    "tmdb_id": 554814,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 554814,
+        "title": "翔んで埼玉",
+        "original_title": "翔んで埼玉",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.3
+      },
+      {
+        "tmdb_id": 1142109,
+        "title": "翔んで埼玉 ～琵琶湖より愛をこめて～",
+        "original_title": "翔んで埼玉 ～琵琶湖より愛をこめて～",
+        "year": 2023,
+        "score": 0.0,
+        "similarity": 0.5,
+        "popularity": 1.1
+      }
+    ]
+  },
+  "2019-6": {
+    "year": 2019,
+    "rank": 6,
+    "title": "ワンス・アポン・ア・タイム・イン・ハリウッド",
+    "tmdb_id": 466272,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 466272,
+        "title": "ワンス・アポン・ア・タイム・イン・ハリウッド",
+        "original_title": "Once Upon a Time in... Hollywood",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 23.7
+      }
+    ]
+  },
+  "2019-7": {
+    "year": 2019,
+    "rank": 7,
+    "title": "空の青さを知る人よ",
+    "tmdb_id": 615165,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 615165,
+        "title": "空の青さを知る人よ",
+        "original_title": "空の青さを知る人よ",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 4.1
+      }
+    ]
+  },
+  "2019-8": {
+    "year": 2019,
+    "rank": 8,
+    "title": "七つの会議",
+    "tmdb_id": 552686,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 552686,
+        "title": "七つの会議",
+        "original_title": "七つの会議",
+        "year": 2019,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.5
+      }
+    ]
+  },
+  "2019-9": {
+    "year": 2019,
+    "rank": 9,
+    "title": "スパイダーマン:スパイダーバース",
+    "tmdb_id": 324857,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 324857,
+        "title": "スパイダーマン：スパイダーバース",
+        "original_title": "Spider-Man: Into the Spider-Verse",
+        "year": 2018,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 26.3
+      },
+      {
+        "tmdb_id": 569094,
+        "title": "スパイダーマン：アクロス・ザ・スパイダーバース",
+        "original_title": "Spider-Man: Across the Spider-Verse",
+        "year": 2023,
+        "score": 0.357,
+        "similarity": 0.857,
+        "popularity": 27.8
+      },
+      {
+        "tmdb_id": 911916,
+        "title": "スパイダーマン：ビヨンド・ザ・スパイダーバース",
+        "original_title": "Spider-Man: Beyond the Spider-Verse",
+        "year": 2027,
+        "score": 0.357,
+        "similarity": 0.857,
+        "popularity": 7.4
+      }
+    ]
+  },
+  "2019-10": {
+    "year": 2019,
+    "rank": 10,
+    "title": "ウィーアーリトルゾンビーズ",
+    "tmdb_id": 565357,
+    "confidence": "manual",
+    "reasons": [],
+    "candidates": []
+  },
+  "2018-1": {
+    "year": 2018,
+    "rank": 1,
+    "title": "マンマ・ミーア！　ヒア・ウィー・ゴー",
+    "tmdb_id": 458423,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 458423,
+        "title": "マンマ・ミーア！ ヒア・ウィー・ゴー",
+        "original_title": "Mamma Mia! Here We Go Again",
+        "year": 2018,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 6.6
+      }
+    ]
+  },
+  "2018-2": {
+    "year": 2018,
+    "rank": 2,
+    "title": "リメンバー・ミー",
+    "tmdb_id": 354912,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 354912,
+        "title": "リメンバー・ミー",
+        "original_title": "Coco",
+        "year": 2017,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 26.4
+      },
+      {
+        "tmdb_id": 23169,
+        "title": "リメンバー・ミー",
+        "original_title": "Remember Me",
+        "year": 2010,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 4.9
+      },
+      {
+        "tmdb_id": 38970,
+        "title": "リメンバー・ミー",
+        "original_title": "Ricordati di me",
+        "year": 2003,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 1.3
+      },
+      {
+        "tmdb_id": 644636,
+        "title": "時の香り～リメンバー・ミー～",
+        "original_title": "時の香り ～リメンバー･ミー～",
+        "year": 2001,
+        "score": 0.278,
+        "similarity": 0.778,
+        "popularity": 0.6
+      },
+      {
+        "tmdb_id": 81760,
+        "title": "동감",
+        "original_title": "동감",
+        "year": 2000,
+        "score": -0.5,
+        "similarity": 0.0,
+        "popularity": 1.2
+      }
+    ]
+  },
+  "2018-3": {
+    "year": 2018,
+    "rank": 3,
+    "title": "ボヘミアン・ラプソディ",
+    "tmdb_id": 424694,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 424694,
+        "title": "ボヘミアン・ラプソディ",
+        "original_title": "Bohemian Rhapsody",
+        "year": 2018,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 11.3
+      }
+    ]
+  },
+  "2018-4": {
+    "year": 2018,
+    "rank": 4,
+    "title": "素敵なダイナマイトスキャンダル",
+    "tmdb_id": 498737,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 498737,
+        "title": "素敵なダイナマイトスキャンダル",
+        "original_title": "素敵なダイナマイトスキャンダル",
+        "year": 2018,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.9
+      }
+    ]
+  },
+  "2018-5": {
+    "year": 2018,
+    "rank": 5,
+    "title": "カメラを止めるな！",
+    "tmdb_id": 513434,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 513434,
+        "title": "カメラを止めるな！",
+        "original_title": "カメラを止めるな！",
+        "year": 2017,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 3.0
+      },
+      {
+        "tmdb_id": 704565,
+        "title": "カメラを止めるな！リモート大作戦！",
+        "original_title": "カメラを止めるな！リモート大作戦！",
+        "year": 2020,
+        "score": 0.196,
+        "similarity": 0.696,
+        "popularity": 0.4
+      },
+      {
+        "tmdb_id": 593580,
+        "title": "カメラを止めるな！スピンオフ『ハリウッド大作戦！』",
+        "original_title": "カメラを止めるな！スピンオフ『ハリウッド大作戦！』",
+        "year": 2019,
+        "score": 0.052,
+        "similarity": 0.552,
+        "popularity": 0.8
+      }
+    ]
+  },
+  "2018-6": {
+    "year": 2018,
+    "rank": 6,
+    "title": "いぬやしき",
+    "tmdb_id": 447743,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 447743,
+        "title": "いぬやしき",
+        "original_title": "いぬやしき",
+        "year": 2018,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 2.5
+      }
+    ]
+  },
+  "2018-7": {
+    "year": 2018,
+    "rank": 7,
+    "title": "バーフバリ 王の凱旋",
+    "tmdb_id": 350312,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 350312,
+        "title": "バーフバリ 王の凱旋",
+        "original_title": "బాహుబలి 2: ది కన్ క్లూజన్",
+        "year": 2017,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 4.3
+      }
+    ]
+  },
+  "2018-8": {
+    "year": 2018,
+    "rank": 8,
+    "title": "ちはやふる　－結び－",
+    "tmdb_id": 485114,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 485114,
+        "title": "ちはやふる 結び",
+        "original_title": "ちはやふる 結び",
+        "year": 2018,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.4
+      }
+    ]
+  },
+  "2018-9": {
+    "year": 2018,
+    "rank": 9,
+    "title": "星くず兄弟の新たな伝説",
+    "tmdb_id": 603516,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 603516,
+        "title": "星くず兄弟の新たな伝説",
+        "original_title": "星くず兄弟の新たな伝説",
+        "year": 2018,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.0
+      }
+    ]
+  },
+  "2018-10": {
+    "year": 2018,
+    "rank": 10,
+    "title": "アベンジャーズ／インフィニティ・ウォー",
+    "tmdb_id": 299536,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 299536,
+        "title": "アベンジャーズ／インフィニティ・ウォー",
+        "original_title": "Avengers: Infinity War",
+        "year": 2018,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 45.2
+      }
+    ]
+  },
+  "2017-1": {
+    "year": 2017,
+    "rank": 1,
+    "title": "ガーディアンズ・オブ・ギャラクシー リミックス",
+    "tmdb_id": 283995,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 283995,
+        "title": "ガーディアンズ・オブ・ギャラクシー：リミックス",
+        "original_title": "Guardians of the Galaxy Vol. 2",
+        "year": 2017,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 18.9
+      }
+    ]
+  },
+  "2017-2": {
+    "year": 2017,
+    "rank": 2,
+    "title": "ベイビー・ドライバー",
+    "tmdb_id": 339403,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 339403,
+        "title": "ベイビー・ドライバー",
+        "original_title": "Baby Driver",
+        "year": 2017,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 17.3
+      }
+    ]
+  },
+  "2017-3": {
+    "year": 2017,
+    "rank": 3,
+    "title": "キングコング 髑髏島の巨神",
+    "tmdb_id": 293167,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 293167,
+        "title": "キングコング：髑髏島の巨神",
+        "original_title": "Kong: Skull Island",
+        "year": 2017,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 14.7
+      }
+    ]
+  },
+  "2017-4": {
+    "year": 2017,
+    "rank": 4,
+    "title": "SING シング",
+    "tmdb_id": 335797,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 335797,
+        "title": "SING／シング",
+        "original_title": "Sing",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 17.7
+      },
+      {
+        "tmdb_id": 369557,
+        "title": "シング・ストリート 未来へのうた",
+        "original_title": "Sing Street",
+        "year": 2016,
+        "score": 0.471,
+        "similarity": 0.471,
+        "popularity": 4.4
+      },
+      {
+        "tmdb_id": 438695,
+        "title": "SING／シング：ネクストステージ",
+        "original_title": "Sing 2",
+        "year": 2021,
+        "score": 0.167,
+        "similarity": 0.667,
+        "popularity": 11.6
+      },
+      {
+        "tmdb_id": 1371727,
+        "title": "SING/シング: Thriller",
+        "original_title": "Sing: Thriller",
+        "year": 2024,
+        "score": 0.136,
+        "similarity": 0.636,
+        "popularity": 2.6
+      },
+      {
+        "tmdb_id": 659542,
+        "title": "ファルコムjdkバンドディーバ 小寺可南子シングス DVD Video",
+        "original_title": "ファルコムjdkバンドディーバ 小寺可南子シングス DVD Video",
+        "year": 2013,
+        "score": -0.146,
+        "similarity": 0.154,
+        "popularity": 0.1
+      }
+    ]
+  },
+  "2017-5": {
+    "year": 2017,
+    "rank": 5,
+    "title": "パッセンジャー",
+    "tmdb_id": 274870,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 274870,
+        "title": "パッセンジャー",
+        "original_title": "Passengers",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 7.8
+      },
+      {
+        "tmdb_id": 1368314,
+        "title": "パッセンジャー",
+        "original_title": "Passenger",
+        "year": 2026,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 8.1
+      },
+      {
+        "tmdb_id": 424061,
+        "title": "パッセンジャー",
+        "original_title": "The Passenger",
+        "year": 2006,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 0.9
+      },
+      {
+        "tmdb_id": 13944,
+        "title": "パッセンジャーズ",
+        "original_title": "Passengers",
+        "year": 2008,
+        "score": 0.433,
+        "similarity": 0.933,
+        "popularity": 2.9
+      },
+      {
+        "tmdb_id": 10538,
+        "title": "パッセンジャー57",
+        "original_title": "Passenger 57",
+        "year": 1992,
+        "score": 0.375,
+        "similarity": 0.875,
+        "popularity": 4.1
+      }
+    ]
+  },
+  "2017-6": {
+    "year": 2017,
+    "rank": 6,
+    "title": "ビジランテ",
+    "tmdb_id": 574076,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 574076,
+        "title": "ビジランテ",
+        "original_title": "ビジランテ",
+        "year": 2017,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.7
+      }
+    ]
+  },
+  "2017-7": {
+    "year": 2017,
+    "rank": 7,
+    "title": "パターソン",
+    "tmdb_id": 370755,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 370755,
+        "title": "パターソン",
+        "original_title": "Paterson",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 4.0
+      }
+    ]
+  },
+  "2017-8": {
+    "year": 2017,
+    "rank": 8,
+    "title": "映画 夜空はいつでも最高密度の青色だ",
+    "tmdb_id": 438339,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 438339,
+        "title": "夜空はいつでも最高密度の青色だ",
+        "original_title": "夜空はいつでも最高密度の青色だ",
+        "year": 2017,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.4
+      }
+    ]
+  },
+  "2017-9": {
+    "year": 2017,
+    "rank": 9,
+    "title": "モアナと伝説の海",
+    "tmdb_id": 277834,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 277834,
+        "title": "モアナと伝説の海",
+        "original_title": "Moana",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 4.1
+      },
+      {
+        "tmdb_id": 1108427,
+        "title": "モアナと伝説の海",
+        "original_title": "Moana",
+        "year": 2026,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 27.4
+      },
+      {
+        "tmdb_id": 1241982,
+        "title": "モアナと伝説の海２",
+        "original_title": "Moana 2",
+        "year": 2024,
+        "score": 0.441,
+        "similarity": 0.941,
+        "popularity": 15.8
+      }
+    ]
+  },
+  "2017-10": {
+    "year": 2017,
+    "rank": 10,
+    "title": "映画 山田孝之3D",
+    "tmdb_id": 512209,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 512209,
+        "title": "映画 山田孝之 3D",
+        "original_title": "映画 山田孝之 3D",
+        "year": 2017,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.4
+      }
+    ]
+  },
+  "2016-1": {
+    "year": 2016,
+    "rank": 1,
+    "title": "ズートピア",
+    "tmdb_id": 269149,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 269149,
+        "title": "ズートピア",
+        "original_title": "Zootopia",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 24.8
+      },
+      {
+        "tmdb_id": 1591771,
+        "title": "ズートピア3",
+        "original_title": "Zootopia 3",
+        "year": null,
+        "score": 0.759,
+        "similarity": 0.909,
+        "popularity": 2.7
+      },
+      {
+        "tmdb_id": 1084242,
+        "title": "ズートピア2",
+        "original_title": "Zootopia 2",
+        "year": 2025,
+        "score": 0.409,
+        "similarity": 0.909,
+        "popularity": 31.7
+      }
+    ]
+  },
+  "2016-2": {
+    "year": 2016,
+    "rank": 2,
+    "title": "ケンとカズ",
+    "tmdb_id": 365816,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 365816,
+        "title": "ケンとカズ",
+        "original_title": "ケンとカズ",
+        "year": 2015,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.5
+      },
+      {
+        "tmdb_id": 1495105,
+        "title": "ケンとカズ",
+        "original_title": "ケンとカズ",
+        "year": null,
+        "score": 0.85,
+        "similarity": 1.0,
+        "popularity": 0.2
+      }
+    ]
+  },
+  "2016-3": {
+    "year": 2016,
+    "rank": 3,
+    "title": "シン・ゴジラ",
+    "tmdb_id": 315011,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 315011,
+        "title": "シン・ゴジラ",
+        "original_title": "シン・ゴジラ",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 13.2
+      },
+      {
+        "tmdb_id": 1158406,
+        "title": "シン・ゴジラ対エヴァンゲリオン交響楽",
+        "original_title": "シン・ゴジラ対エヴァンゲリオン交響楽",
+        "year": 2017,
+        "score": -0.045,
+        "similarity": 0.455,
+        "popularity": 0.5
+      }
+    ]
+  },
+  "2016-4": {
+    "year": 2016,
+    "rank": 4,
+    "title": "シング・ストリート　未来へのうた",
+    "tmdb_id": 369557,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 369557,
+        "title": "シング・ストリート 未来へのうた",
+        "original_title": "Sing Street",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 4.4
+      }
+    ]
+  },
+  "2016-5": {
+    "year": 2016,
+    "rank": 5,
+    "title": "映画　聲の形",
+    "tmdb_id": 378064,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 378064,
+        "title": "映画 聲の形",
+        "original_title": "映画 聲の形",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 16.1
+      }
+    ]
+  },
+  "2016-6": {
+    "year": 2016,
+    "rank": 6,
+    "title": "日本で一番悪い奴ら",
+    "tmdb_id": 400969,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 400969,
+        "title": "日本で一番悪い奴ら",
+        "original_title": "日本で一番悪い奴ら",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.0
+      }
+    ]
+  },
+  "2016-7": {
+    "year": 2016,
+    "rank": 7,
+    "title": "この世界の片隅に",
+    "tmdb_id": 378108,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 378108,
+        "title": "この世界の片隅に",
+        "original_title": "この世界の片隅に",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 3.9
+      },
+      {
+        "tmdb_id": 297050,
+        "title": "この世界の片隅に",
+        "original_title": "この世界の片隅に",
+        "year": 2011,
+        "score": 0.6,
+        "similarity": 1.0,
+        "popularity": 0.7
+      }
+    ]
+  },
+  "2016-8": {
+    "year": 2016,
+    "rank": 8,
+    "title": "ドント・ブリーズ",
+    "tmdb_id": 300669,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 300669,
+        "title": "ドント・ブリーズ",
+        "original_title": "Don't Breathe",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 6.2
+      },
+      {
+        "tmdb_id": 482373,
+        "title": "ドント・ブリーズ2",
+        "original_title": "Don't Breathe 2",
+        "year": 2021,
+        "score": 0.433,
+        "similarity": 0.933,
+        "popularity": 4.7
+      }
+    ]
+  },
+  "2016-9": {
+    "year": 2016,
+    "rank": 9,
+    "title": "闇金ウシジマくん　ザ・ファイナル",
+    "tmdb_id": 447523,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 447523,
+        "title": "闇金ウシジマくん ザ・ファイナル",
+        "original_title": "闇金ウシジマくん ザ・ファイナル",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.4
+      }
+    ]
+  },
+  "2016-10": {
+    "year": 2016,
+    "rank": 10,
+    "title": "ヤクザと憲法",
+    "tmdb_id": 466839,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 466839,
+        "title": "ヤクザと憲法",
+        "original_title": "ヤクザと憲法",
+        "year": 2016,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.3
+      }
+    ]
+  },
+  "2015-1": {
+    "year": 2015,
+    "rank": 1,
+    "title": "スター・ウォーズ　フォースの覚醒",
+    "tmdb_id": 140607,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 140607,
+        "title": "スター・ウォーズ／フォースの覚醒",
+        "original_title": "Star Wars: The Force Awakens",
+        "year": 2015,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 16.0
+      }
+    ]
+  },
+  "2015-2": {
+    "year": 2015,
+    "rank": 2,
+    "title": "アメリカン・スナイパー",
+    "tmdb_id": 190859,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 190859,
+        "title": "アメリカン・スナイパー",
+        "original_title": "American Sniper",
+        "year": 2014,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 10.2
+      }
+    ]
+  },
+  "2015-3": {
+    "year": 2015,
+    "rank": 3,
+    "title": "ストレイト・アウタ・コンプトン",
+    "tmdb_id": 277216,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 277216,
+        "title": "ストレイト・アウタ・コンプトン",
+        "original_title": "Straight Outta Compton",
+        "year": 2015,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 6.6
+      }
+    ]
+  },
+  "2015-4": {
+    "year": 2015,
+    "rank": 4,
+    "title": "マッドマックス　怒りのデス・ロード",
+    "tmdb_id": 76341,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 76341,
+        "title": "マッドマックス 怒りのデス・ロード",
+        "original_title": "Mad Max: Fury Road",
+        "year": 2015,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 23.9
+      }
+    ]
+  },
+  "2015-5": {
+    "year": 2015,
+    "rank": 5,
+    "title": "バクマン。",
+    "tmdb_id": 327536,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 327536,
+        "title": "バクマン。",
+        "original_title": "バクマン。",
+        "year": 2015,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 2.1
+      }
+    ]
+  },
+  "2015-6": {
+    "year": 2015,
+    "rank": 6,
+    "title": "しあわせはどこにある",
+    "tmdb_id": 254375,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 254375,
+        "title": "しあわせはどこにある",
+        "original_title": "Hector and the Search for Happiness",
+        "year": 2014,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 2.0
+      }
+    ]
+  },
+  "2015-7": {
+    "year": 2015,
+    "rank": 7,
+    "title": "海月姫",
+    "tmdb_id": 296071,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 296071,
+        "title": "海月姫",
+        "original_title": "海月姫",
+        "year": 2014,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.6
+      }
+    ]
+  },
+  "2015-8": {
+    "year": 2015,
+    "rank": 8,
+    "title": "野火",
+    "tmdb_id": 283710,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 283710,
+        "title": "野火",
+        "original_title": "野火",
+        "year": 2015,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.8
+      },
+      {
+        "tmdb_id": 1613952,
+        "title": "野火夢遊",
+        "original_title": "野火夢遊",
+        "year": null,
+        "score": 0.517,
+        "similarity": 0.667,
+        "popularity": 0.1
+      },
+      {
+        "tmdb_id": 31427,
+        "title": "野火",
+        "original_title": "野火",
+        "year": 1959,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 1.8
+      },
+      {
+        "tmdb_id": 1185873,
+        "title": "野火",
+        "original_title": "野火",
+        "year": 1958,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 0.2
+      },
+      {
+        "tmdb_id": 1288976,
+        "title": "野火",
+        "original_title": "野火",
+        "year": 1987,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 0.2
+      }
+    ]
+  },
+  "2015-9": {
+    "year": 2015,
+    "rank": 9,
+    "title": "ジュラシック・ワールド",
+    "tmdb_id": 135397,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 135397,
+        "title": "ジュラシック・ワールド",
+        "original_title": "Jurassic World",
+        "year": 2015,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 14.8
+      },
+      {
+        "tmdb_id": 351286,
+        "title": "ジュラシック・ワールド／炎の王国",
+        "original_title": "Jurassic World: Fallen Kingdom",
+        "year": 2018,
+        "score": 0.333,
+        "similarity": 0.833,
+        "popularity": 13.0
+      },
+      {
+        "tmdb_id": 1234821,
+        "title": "ジュラシック・ワールド／復活の大地",
+        "original_title": "Jurassic World Rebirth",
+        "year": 2025,
+        "score": 0.3,
+        "similarity": 0.8,
+        "popularity": 17.4
+      },
+      {
+        "tmdb_id": 507086,
+        "title": "ジュラシック・ワールド／新たなる支配者",
+        "original_title": "Jurassic World Dominion",
+        "year": 2022,
+        "score": 0.241,
+        "similarity": 0.741,
+        "popularity": 13.3
+      },
+      {
+        "tmdb_id": 1036956,
+        "title": "ジュラシック・ワールド／サバイバル・キャンプ: 秘密の冒険",
+        "original_title": "Jurassic World Camp Cretaceous: Hidden Adventure",
+        "year": 2022,
+        "score": 0.088,
+        "similarity": 0.588,
+        "popularity": 2.5
+      }
+    ]
+  },
+  "2015-10": {
+    "year": 2015,
+    "rank": 10,
+    "title": "ピッチ・パーフェクト",
+    "tmdb_id": 114150,
+    "confidence": "manual",
+    "reasons": [],
+    "candidates": []
+  },
+  "2014-1": {
+    "year": 2014,
+    "rank": 1,
+    "title": "スノーピアサー",
+    "tmdb_id": 110415,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 110415,
+        "title": "スノーピアサー",
+        "original_title": "설국열차",
+        "year": 2013,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 20.2
+      }
+    ]
+  },
+  "2014-2": {
+    "year": 2014,
+    "rank": 2,
+    "title": "世界の果ての通学路",
+    "tmdb_id": 222297,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 222297,
+        "title": "世界の果ての通学路",
+        "original_title": "Sur le chemin de l'école",
+        "year": 2013,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.8
+      }
+    ]
+  },
+  "2014-3": {
+    "year": 2014,
+    "rank": 3,
+    "title": "LIFE!",
+    "tmdb_id": 116745,
+    "confidence": "manual",
+    "reasons": [],
+    "candidates": []
+  },
+  "2014-4": {
+    "year": 2014,
+    "rank": 4,
+    "title": "LEGOムービー",
+    "tmdb_id": 137106,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 137106,
+        "title": "LEGO ムービー",
+        "original_title": "The Lego Movie",
+        "year": 2014,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 12.3
+      },
+      {
+        "tmdb_id": 177271,
+        "title": "LEGO バットマン：ザ・ムービー ＜ヒーロー大集合＞",
+        "original_title": "LEGO Batman: The Movie - DC Super Heroes Unite",
+        "year": 2013,
+        "score": 0.552,
+        "similarity": 0.552,
+        "popularity": 0.6
+      },
+      {
+        "tmdb_id": 280217,
+        "title": "レゴ ムービー 2",
+        "original_title": "The Lego Movie 2: The Second Part",
+        "year": 2019,
+        "score": 0.033,
+        "similarity": 0.533,
+        "popularity": 9.1
+      },
+      {
+        "tmdb_id": 324849,
+        "title": "レゴバットマン ザ・ムービー",
+        "original_title": "The Lego Batman Movie",
+        "year": 2017,
+        "score": -0.1,
+        "similarity": 0.4,
+        "popularity": 9.5
+      },
+      {
+        "tmdb_id": 274862,
+        "title": "レゴ(R)ニンジャゴー ザ・ムービー",
+        "original_title": "The Lego Ninjago Movie",
+        "year": 2017,
+        "score": -0.136,
+        "similarity": 0.364,
+        "popularity": 7.7
+      }
+    ]
+  },
+  "2014-5": {
+    "year": 2014,
+    "rank": 5,
+    "title": "ベイマックス",
+    "tmdb_id": 177572,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 177572,
+        "title": "ベイマックス",
+        "original_title": "Big Hero 6",
+        "year": 2014,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 22.2
+      }
+    ]
+  },
+  "2014-6": {
+    "year": 2014,
+    "rank": 6,
+    "title": "X-MEN:フューチャー&パスト",
+    "tmdb_id": 127585,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 127585,
+        "title": "X-MEN：フューチャー＆パスト",
+        "original_title": "X-Men: Days of Future Past",
+        "year": 2014,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 18.2
+      }
+    ]
+  },
+  "2014-7": {
+    "year": 2014,
+    "rank": 7,
+    "title": "リアリティのダンス",
+    "tmdb_id": 137698,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 137698,
+        "title": "リアリティのダンス",
+        "original_title": "La danza de la realidad",
+        "year": 2013,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.2
+      }
+    ]
+  },
+  "2014-8": {
+    "year": 2014,
+    "rank": 8,
+    "title": "そこのみにて光り輝く",
+    "tmdb_id": 287778,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 287778,
+        "title": "そこのみにて光輝く",
+        "original_title": "そこのみにて光輝く",
+        "year": 2014,
+        "score": 0.947,
+        "similarity": 0.947,
+        "popularity": 1.0
+      }
+    ]
+  },
+  "2014-9": {
+    "year": 2014,
+    "rank": 9,
+    "title": "インサイド・ルーウィン・デイヴィス/名もなき男の歌",
+    "tmdb_id": 86829,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 86829,
+        "title": "インサイド・ルーウィン・デイヴィス 名もなき男の歌",
+        "original_title": "Inside Llewyn Davis",
+        "year": 2013,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 5.6
+      }
+    ]
+  },
+  "2014-10": {
+    "year": 2014,
+    "rank": 10,
+    "title": "FLY ME TO MINAMI/恋するミナミ",
+    "tmdb_id": 320054,
+    "confidence": "manual",
+    "reasons": [],
+    "candidates": []
+  },
+  "2013-1": {
+    "year": 2013,
+    "rank": 1,
+    "title": "みなさん、さようなら",
+    "tmdb_id": 200358,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 200358,
+        "title": "みなさん、さようなら",
+        "original_title": "みなさん、さようなら",
+        "year": 2013,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.9
+      },
+      {
+        "tmdb_id": 11042,
+        "title": "みなさん、さようなら",
+        "original_title": "Les invasions barbares",
+        "year": 2003,
+        "score": 0.5,
+        "similarity": 1.0,
+        "popularity": 1.7
+      }
+    ]
+  },
+  "2013-2": {
+    "year": 2013,
+    "rank": 2,
+    "title": "ライフ・オブ・パイ／トラと漂流した227日",
+    "tmdb_id": 87827,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 87827,
+        "title": "ライフ・オブ・パイ／トラと漂流した227日",
+        "original_title": "Life of Pi",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 10.2
+      }
+    ]
+  },
+  "2013-3": {
+    "year": 2013,
+    "rank": 3,
+    "title": "クロニクル",
+    "tmdb_id": 76726,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 76726,
+        "title": "クロニクル",
+        "original_title": "Chronicle",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 5.1
+      },
+      {
+        "tmdb_id": 340746,
+        "title": "悪のクロニクル",
+        "original_title": "악의 연대기",
+        "year": 2015,
+        "score": 0.333,
+        "similarity": 0.833,
+        "popularity": 1.6
+      },
+      {
+        "tmdb_id": 998944,
+        "title": "ガチバン クロニクル",
+        "original_title": "ガチバン クロニクル",
+        "year": 2014,
+        "score": 0.214,
+        "similarity": 0.714,
+        "popularity": 0.6
+      },
+      {
+        "tmdb_id": 527435,
+        "title": "クリスマス・クロニクル",
+        "original_title": "The Christmas Chronicles",
+        "year": 2018,
+        "score": 0.167,
+        "similarity": 0.667,
+        "popularity": 11.8
+      },
+      {
+        "tmdb_id": 714194,
+        "title": "『進撃の巨人』〜クロニクル〜",
+        "original_title": "『進撃の巨人』〜クロニクル〜",
+        "year": 2020,
+        "score": 0.167,
+        "similarity": 0.667,
+        "popularity": 3.4
+      }
+    ]
+  },
+  "2013-4": {
+    "year": 2013,
+    "rank": 4,
+    "title": "横道世之介",
+    "tmdb_id": 200145,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 200145,
+        "title": "横道世之介",
+        "original_title": "横道世之介",
+        "year": 2013,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 2.0
+      },
+      {
+        "tmdb_id": 1847391,
+        "title": "永遠と横道世之介",
+        "original_title": "永遠と横道世之介",
+        "year": null,
+        "score": 0.619,
+        "similarity": 0.769,
+        "popularity": 0.4
+      },
+      {
+        "tmdb_id": 1847439,
+        "title": "Yonosuke Yokomichi Collection",
+        "original_title": "横道世之介 シリーズ",
+        "year": null,
+        "score": 0.564,
+        "similarity": 0.714,
+        "popularity": 0
+      }
+    ]
+  },
+  "2013-5": {
+    "year": 2013,
+    "rank": 5,
+    "title": "キャビン",
+    "tmdb_id": 22970,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 22970,
+        "title": "キャビン",
+        "original_title": "The Cabin in the Woods",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 10.0
+      },
+      {
+        "tmdb_id": 28739,
+        "title": "キャビン・フィーバー2",
+        "original_title": "Cabin Fever 2: Spring Fever",
+        "year": 2009,
+        "score": 0.271,
+        "similarity": 0.571,
+        "popularity": 2.4
+      },
+      {
+        "tmdb_id": 11547,
+        "title": "キャビン・フィーバー",
+        "original_title": "Cabin Fever",
+        "year": 2003,
+        "score": 0.115,
+        "similarity": 0.615,
+        "popularity": 2.5
+      },
+      {
+        "tmdb_id": 298584,
+        "title": "キャビン・フィーバー リブート",
+        "original_title": "Cabin Fever",
+        "year": 2016,
+        "score": -0.029,
+        "similarity": 0.471,
+        "popularity": 2.1
+      },
+      {
+        "tmdb_id": 157424,
+        "title": "キャビン・フィーバー ペイシェント・ゼロ",
+        "original_title": "Cabin Fever: Patient Zero",
+        "year": 2014,
+        "score": -0.119,
+        "similarity": 0.381,
+        "popularity": 2.1
+      }
+    ]
+  },
+  "2013-6": {
+    "year": 2013,
+    "rank": 6,
+    "title": "シュガー・ラッシュ",
+    "tmdb_id": 82690,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 82690,
+        "title": "シュガー・ラッシュ",
+        "original_title": "Wreck-It Ralph",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 19.6
+      },
+      {
+        "tmdb_id": 404368,
+        "title": "シュガー・ラッシュ：オンライン",
+        "original_title": "Ralph Breaks the Internet",
+        "year": 2018,
+        "score": 0.262,
+        "similarity": 0.762,
+        "popularity": 13.0
+      }
+    ]
+  },
+  "2013-7": {
+    "year": 2013,
+    "rank": 7,
+    "title": "パシフィック・リム",
+    "tmdb_id": 68726,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 68726,
+        "title": "パシフィック・リム",
+        "original_title": "Pacific Rim",
+        "year": 2013,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 13.1
+      },
+      {
+        "tmdb_id": 268896,
+        "title": "パシフィック・リム アップライジング",
+        "original_title": "Pacific Rim: Uprising",
+        "year": 2018,
+        "score": 0.167,
+        "similarity": 0.667,
+        "popularity": 8.0
+      }
+    ]
+  },
+  "2013-8": {
+    "year": 2013,
+    "rank": 8,
+    "title": "ルビー・スパークス",
+    "tmdb_id": 103332,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 103332,
+        "title": "ルビー・スパークス",
+        "original_title": "Ruby Sparks",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 3.7
+      }
+    ]
+  },
+  "2013-9": {
+    "year": 2013,
+    "rank": 9,
+    "title": "007/スカイフォール",
+    "tmdb_id": 37724,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 37724,
+        "title": "007 スカイフォール",
+        "original_title": "Skyfall",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 16.2
+      }
+    ]
+  },
+  "2013-10": {
+    "year": 2013,
+    "rank": 10,
+    "title": "ジャンゴ 繋がれざる者",
+    "tmdb_id": 68718,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 68718,
+        "title": "ジャンゴ 繋がれざる者",
+        "original_title": "Django Unchained",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 28.7
+      }
+    ]
+  },
+  "2012-1": {
+    "year": 2012,
+    "rank": 1,
+    "title": "SRサイタマノラッパー　ロードサイドの逃亡者",
+    "tmdb_id": 261514,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 261514,
+        "title": "SR サイタマノラッパー ロードサイドの逃亡者",
+        "original_title": "SR サイタマノラッパー ロードサイドの逃亡者",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.5
+      }
+    ]
+  },
+  "2012-2": {
+    "year": 2012,
+    "rank": 2,
+    "title": "桐島、部活やめるってよ",
+    "tmdb_id": 175041,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 175041,
+        "title": "桐島、部活やめるってよ",
+        "original_title": "桐島、部活やめるってよ",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 2.0
+      }
+    ]
+  },
+  "2012-3": {
+    "year": 2012,
+    "rank": 3,
+    "title": "しあわせのパン",
+    "tmdb_id": 135598,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 135598,
+        "title": "しあわせのパン",
+        "original_title": "しあわせのパン",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 1.3
+      }
+    ]
+  },
+  "2012-4": {
+    "year": 2012,
+    "rank": 4,
+    "title": "ドライヴ",
+    "tmdb_id": 64690,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 64690,
+        "title": "ドライヴ",
+        "original_title": "Drive",
+        "year": 2011,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 14.4
+      },
+      {
+        "tmdb_id": 451918,
+        "title": "ヘヴィ・ドライヴ",
+        "original_title": "Little Woods",
+        "year": 2019,
+        "score": 0.227,
+        "similarity": 0.727,
+        "popularity": 1.2
+      },
+      {
+        "tmdb_id": 480823,
+        "title": "ワイルド・ドライヴ",
+        "original_title": "Dirt",
+        "year": 2018,
+        "score": 0.167,
+        "similarity": 0.667,
+        "popularity": 1.6
+      }
+    ]
+  },
+  "2012-5": {
+    "year": 2012,
+    "rank": 5,
+    "title": "おおかみこどもの雨と雪",
+    "tmdb_id": 110420,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 110420,
+        "title": "おおかみこどもの雨と雪",
+        "original_title": "おおかみこどもの雨と雪",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 8.9
+      }
+    ]
+  },
+  "2012-6": {
+    "year": 2012,
+    "rank": 6,
+    "title": "隣る人",
+    "tmdb_id": 1030623,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 1030623,
+        "title": "隣る人",
+        "original_title": "隣る人",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 0.0
+      },
+      {
+        "tmdb_id": 356842,
+        "title": "招かれざる隣人",
+        "original_title": "The Ones Below",
+        "year": 2016,
+        "score": -0.1,
+        "similarity": 0.4,
+        "popularity": 1.5
+      },
+      {
+        "tmdb_id": 1076535,
+        "title": "サイド バイ サイド 隣にいる人",
+        "original_title": "サイド バイ サイド 隣にいる人",
+        "year": 2023,
+        "score": -0.125,
+        "similarity": 0.375,
+        "popularity": 0.8
+      },
+      {
+        "tmdb_id": 636282,
+        "title": "偽りの隣人 ある諜報員の告白",
+        "original_title": "이웃사촌",
+        "year": 2020,
+        "score": -0.25,
+        "similarity": 0.25,
+        "popularity": 1.3
+      },
+      {
+        "tmdb_id": 882374,
+        "title": "赤い長襦袢　人妻乱れ床",
+        "original_title": "赤い長襦袢　人妻乱れ床",
+        "year": 2002,
+        "score": -0.346,
+        "similarity": 0.154,
+        "popularity": 0.4
+      }
+    ]
+  },
+  "2012-7": {
+    "year": 2012,
+    "rank": 7,
+    "title": "アウトレイジ　ビヨンド",
+    "tmdb_id": 121828,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 121828,
+        "title": "アウトレイジ ビヨンド",
+        "original_title": "アウトレイジ ビヨンド",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 2.3
+      }
+    ]
+  },
+  "2012-8": {
+    "year": 2012,
+    "rank": 8,
+    "title": "サニー　永遠の仲間たち",
+    "tmdb_id": 77117,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 77117,
+        "title": "サニー 永遠の仲間たち",
+        "original_title": "써니",
+        "year": 2011,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 2.5
+      }
+    ]
+  },
+  "2012-9": {
+    "year": 2012,
+    "rank": 9,
+    "title": "アタック・ザ・ブロック",
+    "tmdb_id": 59678,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 59678,
+        "title": "アタック・ザ・ブロック",
+        "original_title": "Attack the Block",
+        "year": 2011,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 3.4
+      }
+    ]
+  },
+  "2012-10": {
+    "year": 2012,
+    "rank": 10,
+    "title": "ダークナイト・ライジング",
+    "tmdb_id": 49026,
+    "confidence": "high",
+    "reasons": [],
+    "candidates": [
+      {
+        "tmdb_id": 49026,
+        "title": "ダークナイト・ライジング",
+        "original_title": "The Dark Knight Rises",
+        "year": 2012,
+        "score": 1.0,
+        "similarity": 1.0,
+        "popularity": 22.0
+      }
+    ]
+  }
+}
