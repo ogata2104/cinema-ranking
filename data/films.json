@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T13:00:21+00:00",
+  "updated_at": "2026-12-02T13:35:49+00:00",
   "kinds": {
     "flatrate": "見放題",
     "free": "無料",
@@ -5415,6 +5415,11 @@
       "providers": {
         "flatrate": [
           {
+            "id": 8,
+            "name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
             "id": 9,
             "name": "Amazon Prime Video",
             "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
@@ -5423,6 +5428,11 @@
             "id": 84,
             "name": "U-NEXT",
             "logo_path": "/3DGpCh83CR9lDzyKbNWlmUBexBF.png"
+          },
+          {
+            "id": 1796,
+            "name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
           },
           {
             "id": 2100,
