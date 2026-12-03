@@ -90,7 +90,7 @@ def header(meta, years, depth, current=None):
     return f"""<header class="site-header">
   <a class="site-title" href="{up}"><img class="site-icon" src="{up}icon.png" alt="" width="32" height="32">{esc(meta['title'])}</a>
   <nav class="year-nav" aria-label="年別">{links}</nav>
-  <a class="home-link" href="https://ogata2104.github.io/">ogata2104.github.io</a>
+  <a class="home-link" href="https://ogata2104.github.io/">2104’s Ordinary World</a>
 </header>"""
 
 
