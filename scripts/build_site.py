@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """data/rankings.json と data/films.json から静的サイトを site/ に生成する。
 
-- site/index.html       … 全年一覧（年ごとにポスターを並べる）
+- site/index.html        … 一覧の 1 ページ目（新しい年から 10 年分。年ごとにポスターを並べる）
+- site/page/<n>/index.html … 一覧の 2 ページ目以降（さらに古い 10 年分ずつ）
 - site/<年>/index.html  … 年別ランキング（ポスター・配信アイコン・リンク）
 - site/style.css
 
@@ -146,7 +147,7 @@ def year_page(meta, y, films, years, updated_at):
         link = film["tmdb_url"] if film else None
         img = poster(film, f["title"])
         img = f'<a class="poster" href="{esc(link)}">{img}</a>' if link else f'<span class="poster">{img}</span>'
-        items.append(f"""<li class="film rank-{f['rank']}">
+        items.append(f"""<li class="film rank-{f['rank']}" id="rank-{f['rank']}">
   {img}
   <div class="info">
     <span class="rank">{f['rank']}</span>
@@ -171,28 +172,56 @@ def year_page(meta, y, films, years, updated_at):
     return page(f"{y['year']}年 | {meta['title']}", body, 1, f"{y['year']}年に観た映画の個人的ランキング")
 
 
-def index_page(meta, data_years, films, years, updated_at):
+PER_PAGE = 10  # 一覧 1 ページに載せる年数
+
+
+def page_href(n, up):
+    """一覧の n ページ目（1 始まり）への相対 URL。1 ページ目はトップページ。"""
+    return (up or "./") if n == 1 else f"{up}page/{n}/"
+
+
+def pager(chunks, current, depth):
+    """「2025〜2016 / 2015〜2012」のようなページ切り替えリンク。"""
+    up = "../" * depth
+    links = []
+    for n, rows in enumerate(chunks, 1):
+        label = f"{rows[0]['year']}〜{rows[-1]['year']}" if len(rows) > 1 else f"{rows[0]['year']}"
+        cur = ' aria-current="page"' if n == current else ""
+        links.append(f'<li><a href="{page_href(n, up)}"{cur}>{label}</a></li>')
+    return f'<nav class="pager" aria-label="ページ"><ol>{"".join(links)}</ol></nav>'
+
+
+def index_page(meta, chunks, n, films, years, updated_at):
+    depth = 0 if n == 1 else 2
+    up = "../" * depth
+    rows = chunks[n - 1]
     sections = []
-    for y in data_years:
+    for y in rows:
         cells = []
         for f in y["films"]:
             film = films.get(f"{y['year']}-{f['rank']}")
             cells.append(
-                f'<li><a href="{y["year"]}/" title="{f["rank"]}位 {esc(f["title"])}">'
+                f'<li><a href="{up}{y["year"]}/#rank-{f["rank"]}" title="{f["rank"]}位 {esc(f["title"])}">'
                 f'<span class="rank">{f["rank"]}</span>{poster(film, f["title"], "w185", 185, 278)}</a></li>'
             )
         top = esc(y["films"][0]["title"])
         sections.append(f"""<section class="year-row">
-  <h2><a href="{y['year']}/">{y['year']}</a> <span class="top">1位 {top}</span></h2>
+  <h2><a href="{up}{y['year']}/">{y['year']}</a> <span class="top">1位 {top}</span></h2>
   <ol class="strip">{''.join(cells)}</ol>
 </section>""")
-    body = f"""{header(meta, years, 0)}
+    nav = pager(chunks, n, depth) if len(chunks) > 1 else ""
+    body = f"""{header(meta, years, depth)}
 <main class="index">
   <p class="lead">{esc(meta['description'])}</p>
+  {nav}
 {chr(10).join(sections)}
+  {nav}
 </main>
-{footer(updated_at, 0)}"""
-    return page(meta["title"], body, 0, meta["description"])
+{footer(updated_at, depth)}"""
+    if n == 1:
+        return page(meta["title"], body, 0, meta["description"])
+    span = f"{rows[0]['year']}〜{rows[-1]['year']}"
+    return page(f"{span} | {meta['title']}", body, depth, f"{span}年に観た映画の個人的ランキング")
 
 
 def main():
@@ -209,12 +238,17 @@ def main():
     for name in ("style.css", "tmdb.svg", "icon.png"):
         if (ROOT / "assets" / name).exists():
             shutil.copy(ROOT / "assets" / name, SITE / name)
-    (SITE / "index.html").write_text(index_page(meta, data_years, films, years, updated))
+    # 一覧は新しい年から 10 年分ずつ改ページする。1 ページ目がトップページ。
+    chunks = [data_years[i:i + PER_PAGE] for i in range(0, len(data_years), PER_PAGE)]
+    for n in range(1, len(chunks) + 1):
+        d = SITE if n == 1 else SITE / "page" / str(n)
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(index_page(meta, chunks, n, films, years, updated))
     for y in data_years:
         d = SITE / str(y["year"])
         d.mkdir()
         (d / "index.html").write_text(year_page(meta, y, films, years, updated))
-    print(f"{len(data_years) + 1} ページ -> {SITE.relative_to(ROOT)}/")
+    print(f"{len(data_years) + len(chunks)} ページ -> {SITE.relative_to(ROOT)}/")
 
 
 if __name__ == "__main__":
