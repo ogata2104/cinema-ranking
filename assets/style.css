@@ -226,20 +226,19 @@ main {
   padding: 0;
   list-style: none;
 }
-/* TMDB ロゴと同じグラデーション（緑 → 水色）と紺の文字色に合わせる */
+/* 長方形＋左端のアクセントバー。色は TMDB ロゴの緑（ホバー）と水色（現在ページ） */
 .pager a {
   display: block;
-  padding: 0.35rem 1rem;
-  border: 1px solid rgb(60 190 201 / 0.45);
-  border-radius: 999px;
-  color: #90cea1;
+  padding: 0.4rem 1rem 0.4rem 0.85rem;
+  background: var(--panel);
+  border-left: 3px solid var(--line);
+  color: var(--muted);
   font-variant-numeric: tabular-nums;
   text-decoration: none;
 }
-.pager a:hover { color: #01b4e4; border-color: #01b4e4; background: rgb(1 180 228 / 0.08); }
+.pager a:hover { color: var(--text); border-left-color: #90cea1; }
 .pager a[aria-current="page"] {
-  background: linear-gradient(90deg, #90cea1, #3cbec9 56%, #00b3e5);
-  border-color: transparent;
-  color: #0d253f;
+  border-left-color: #01b4e4;
+  color: var(--text);
   font-weight: 700;
 }
