@@ -157,8 +157,6 @@ def year_page(meta, y, films, years, updated_at):
   </div>
 </li>""")
     notes = "".join(f'<p class="note">{esc(n)}</p>' for n in y.get("notes", []))
-    tumblr = y.get("tumblr", {}).get("url")
-    orig = f'<p class="source"><a href="{esc(tumblr)}">元の投稿（Tumblr）</a></p>' if tumblr else ""
     body = f"""{header(meta, years, 1, y['year'])}
 <main class="year">
   <h1>{y['year']}年のベスト10</h1>
@@ -166,7 +164,6 @@ def year_page(meta, y, films, years, updated_at):
   <ol class="films">
 {chr(10).join(items)}
   </ol>
-  {orig}
 </main>
 {footer(updated_at, 1)}"""
     return page(f"{y['year']}年 | {meta['title']}", body, 1, f"{y['year']}年に観た映画の個人的ランキング")

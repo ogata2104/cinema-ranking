@@ -193,8 +193,6 @@ main {
   text-align: center;
 }
 
-.source { font-size: 0.85rem; }
-
 /* フッター */
 .site-footer {
   border-top: 1px solid var(--line);
